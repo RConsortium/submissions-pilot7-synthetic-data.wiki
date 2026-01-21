@@ -14,7 +14,7 @@ CSR-like summaries + loss vs targets]
 
   F --> G[Run Ledger  
 log θ, seeds, artifacts, scores]
-  G --> C
+
 
   subgraph AI_Agents[AI Agents]
     A1[Extract targets from CSRs + config drafts]:::agent
