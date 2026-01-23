@@ -43,7 +43,7 @@
 
 Meeting Notes — Synthetic / Benchmark Clinical Trial Data
 
-## Key Agreements
+Key Agreements
 - The team strongly agrees that generating **benchmark datasets that resemble real clinical trial data** has tremendous value for method development, validation, and cross-industry learning.
 - There are many existing tools that simulate **specific aspects** of clinical trial data, for example:
   - Endpoint statistical characteristics  
@@ -51,7 +51,7 @@ Meeting Notes — Synthetic / Benchmark Clinical Trial Data
   - Enrollment and follow-up timelines  
 - With recent **AI advancements**, there is a unique opportunity to **bring these different aspects together** into a more integrated simulation framework.
 
-## Vision & Scope
+Vision & Scope
 - The goal is to **simulate end-to-end clinical trial data**, including:
   - eCRF-like raw data  
   - SDTM  
@@ -59,14 +59,14 @@ Meeting Notes — Synthetic / Benchmark Clinical Trial Data
 - This provides an alternative to the traditional approach where statisticians primarily simulate **ADaM-level data only**.
 - The scope is intentionally **ambitious** and recognized as large.
 
-## Phased Approach
+Phased Approach
 - We will **not attempt to boil the ocean**.
 - The plan is to:
   - Start with **disease areas where Submission WG members have rich domain experience**
   - Initially focus on **a subset of key variables**, especially those related to **primary endpoints**
   - Expand iteratively over time
 
-## Next Steps
+Next Steps
 - **Initial disease areas**:
   - Cardiovascular & metabolic diseases  
   - Alzheimer’s disease  
