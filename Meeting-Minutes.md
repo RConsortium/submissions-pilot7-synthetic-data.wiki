@@ -1,0 +1,87 @@
+# **Date:** Jan 23 2026 
+**Purpose:** Align on scope, starting point, evaluation approach, and near-term action items for high-fidelity clinical trial data simulation.
+
+
+1) Key Decisions
+
+- **Start small, aim for high quality:** We will begin by simulating **one high-quality dataset** using **CDISC Pilot 1** as the primary reference.
+- **SDTM first:** The initial simulation target is **SDTM**. Downstream ADaM/TLF generation will be handled as part of evaluation and iteration.
+- **Scale later to harder settings:** Once the simulation approach and evaluation loop are mature, we will expand to more challenging use cases where reference materials are limited (e.g., **COVID** scenarios).
+
+
+2) Evaluation Approach
+
+- Define a focused set of outputs to “match well” against the Pilot 1 reference package:
+  - Review the **Pilot 1 CSR** and select a **Top 20 TLF** list as primary evaluation targets.
+- **Comparison strategy:**
+  - Generate ADaM/TLF from simulated SDTM and compare resulting TLFs against those in the CSR.
+  - We may leverage **Pilot 6 code** (where applicable) to derive ADaM/TLF from the simulated data, then evaluate alignment between:
+    - **TLFs from simulated data** vs. **CSR TLFs** (reference)
+
+
+3) Action Items
+
+- **Ning**
+  - Collect all **CDISC Pilot 1** related materials (CSR, define, and any supporting docs).
+  - Share a preliminary **workflow + folder structure** for the project repository.
+- **Eric, Ning, Yilong**
+  - Review the **CDISC Pilot 1 CSR** and define the **Top 20 TLFs** to target for high match score.
+- **Yilong & Ning**
+  - Connect **Terry** to explore **legal consultation** (e.g., usage boundaries, licensing, distribution considerations).
+
+
+
+ 4) Next Steps / Follow-ups
+
+- Confirm the “Top 20 TLF” list and agree on what “high match score” means (metrics and acceptable thresholds).
+- Stand up the initial repo structure and workflow draft to enable rapid iteration and shared contributions.
+
+
+----
+
+# Date: Jan 18 2026
+
+Meeting Notes — Synthetic / Benchmark Clinical Trial Data
+
+## Key Agreements
+- The team strongly agrees that generating **benchmark datasets that resemble real clinical trial data** has tremendous value for method development, validation, and cross-industry learning.
+- There are many existing tools that simulate **specific aspects** of clinical trial data, for example:
+  - Endpoint statistical characteristics  
+  - Biomarker–subpopulation relationships  
+  - Enrollment and follow-up timelines  
+- With recent **AI advancements**, there is a unique opportunity to **bring these different aspects together** into a more integrated simulation framework.
+
+## Vision & Scope
+- The goal is to **simulate end-to-end clinical trial data**, including:
+  - eCRF-like raw data  
+  - SDTM  
+  - ADaM  
+- This provides an alternative to the traditional approach where statisticians primarily simulate **ADaM-level data only**.
+- The scope is intentionally **ambitious** and recognized as large.
+
+## Phased Approach
+- We will **not attempt to boil the ocean**.
+- The plan is to:
+  - Start with **disease areas where Submission WG members have rich domain experience**
+  - Initially focus on **a subset of key variables**, especially those related to **primary endpoints**
+  - Expand iteratively over time
+
+## Next Steps
+- **Initial disease areas**:
+  - Cardiovascular & metabolic diseases  
+  - Alzheimer’s disease  
+  - Oncology  
+
+- **Action items**:
+  - **Eric, Ning, and Yilong** to identify representative **CSRs, protocols, and SAPs**  
+    - Volunteers welcome  
+    - Additional disease area suggestions encouraged
+  - Start collecting **existing data-simulation packages**  
+    - Help needed from all members
+  - **Jimeng’s team** to provide an overview of their current data-simulation efforts described in their proposed paper
+
+
+
+
+
+
