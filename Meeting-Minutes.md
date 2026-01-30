@@ -21,7 +21,6 @@ We have established a workflow and folder structure for our collaboration:
 ### 3. ADaM/TLF Derivation
 **Owner**: Pilot 6 team
 - Replace ADaM and TLF derivation codes under `mapper/` once ready
-- Patient-level dataset links are available in the Pilot 7 README
 
 ### 4. Simulation Tool Inventory
 **Owner**: Eric & Ning
