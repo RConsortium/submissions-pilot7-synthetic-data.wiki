@@ -1,3 +1,34 @@
+# **Date:** Jan 30 2026 
+
+## Project Setup
+
+We have established a workflow and folder structure for our collaboration:
+
+- **Reference materials**: The complete CSR (including protocol and SAP) is available in the `reference/` folder
+- **TLF outputs**: All target TLFs are stored under `reference/cdiscpilot1_TLFs/` (one PDF per output)
+
+## Next Steps
+
+### 1. Simulator Code Replacement
+**Owner**: Jimeng & Brandon
+- Replace placeholder scripts under the `simulator/` directory
+
+### 2. TLF Accuracy Tier Definition
+**Owner**: Eric, Yilong & Ning
+- Review target TLFs and define accuracy tiers (currently using TLF 14-1 through 14-5 as examples)
+- Define additional data validation rules as needed
+
+### 3. ADaM/TLF Derivation
+**Owner**: Pilot 6 team
+- Replace ADaM and TLF derivation codes under `mapper/` once ready
+- Patient-level dataset links are available in the Pilot 7 README
+
+### 4. Simulation Tool Inventory
+**Owner**: Eric & Ning
+- Collect information on existing simulation tools beyond 'Target'
+- Consider creating a Google Form to gather this information
+- Coordinate distribution during Ben's blog post release
+
 # **Date:** Jan 23 2026 
 **Purpose:** Align on scope, starting point, evaluation approach, and near-term action items for high-fidelity clinical trial data simulation.
 
