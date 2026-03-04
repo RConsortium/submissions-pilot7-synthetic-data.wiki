@@ -1,3 +1,35 @@
+# **Date:** Feb 27 2026
+
+  Presentations
+
+  1. [TrialSimulator](https://zhangh12.github.io/TrialSimulator/) Overview — Han Zhang
+
+  Han Zhang presented link, highlighting its unique features:
+  - Handling of special cases involving complex endpoints
+  - Support for adaptive design (e.g., simulations covering dropping arms)
+
+  2. Causal Model + TrialMind for SDTM Simulation — Erick Scott
+
+  Erick Scott presented the current progress on using a causal model and TrialMind to simulate SDTM data.
+
+  Discussion: Expanding Pilot 7
+
+  The team discussed expanding the scope of Pilot 7. In addition to providing a number of high-quality SDTM datasets,
+  the proposal is to also open-source some "skills" for simulations.
+
+
+**Proposed restructuring — separate Pilot 7 into 7a and 7b:**
+
+**- Pilot 7a: High-quality, comprehensive SDTM datasets for future developers to test and demonstrate tools.**  
+**- Pilot 7b: An open-source repository of skills allowing users to run specialized simulations themselves.**  
+    **- Note: The skills in 7b are not intended to cover a comprehensive set of data as 7a aims to.**  
+    **- Starting point will be designing simulations enabled by rpact, gsDesign, TrialSimulator, and beyond.**
+
+  Next Steps
+
+  1. Erick Scott will ask the broader team to review the simulated SDTM data once it is in better shape.
+  2. Formalize the Pilot 7 "skills open source" plan, specifically the 7a/7b split described above.
+
 # **Date:** Jan 30 2026 
 
 ## Project Setup
