@@ -21,7 +21,7 @@
 **Proposed restructuring — separate Pilot 7 into 7a and 7b:**
 
 **- Pilot 7a: High-quality, comprehensive SDTM datasets for future developers to test and demonstrate tools.**  
-**- Pilot 7b: An open-source repository of skills allowing users to run specialized simulations themselves.**  
+**- Pilot 7b: An open-source repository of skills allowing users to run specialized simulations perform pharma day-to-day tasks themselves.**  
     **- Note: The skills in 7b are not intended to cover a comprehensive set of data as 7a aims to.**  
     **- Starting point will be designing simulations enabled by rpact, gsDesign, TrialSimulator, and beyond.**
 
