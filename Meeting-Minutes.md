@@ -2,7 +2,7 @@
 
   Presentations
 
-  1. [TrialSimulator](https://zhangh12.github.io/TrialSimulator/) Overview — Han Zhang
+  1. [TrialSimulator](https://zhangh12.github.io/TrialSimulator/) Overview — Han Zhang [slides](https://rpubs.com/zhangh12/1406088)
 
   Han Zhang presented link, highlighting its unique features:
   - Handling of special cases involving complex endpoints
