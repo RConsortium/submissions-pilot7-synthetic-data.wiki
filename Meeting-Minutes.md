@@ -1,4 +1,28 @@
-# **Date:** Feb 27 2026
+## Date: Mar 13 2026  
+
+
+AI Skills Development Across Organizations: Multiple participants shared their internal AI/skills initiatives
+
+Open Sourcing AI Skills Initiative:   
+* Main proposal: Collaboratively develop and open source basic AI skills to avoid reinventing solutions within each company    
+* Suggested approach: Identify common problems, define inputs/outputs, create evaluation criteria, and develop example question-answer pairs    
+* Need to establish good practices for writing and evolving skills, similar to CI/CD pipelines    
+* Starting point: simulation using commonly used R packages    
+
+Model and Tool Considerations    
+* Discussion about using proprietary vs open source models (Claude vs Llama, etc.)    
+* Most organizations currently standardizing on frontier models like Claude    
+* Interest in benchmarking different models and decoupling skills from specific foundation models    
+
+
+Next Steps and Resources    
+* Proposal to continue Pilot 7 with added focus on skills development (potentially "Pilot 7S")    
+* Discussion about funding needs for API tokens - will reach out to consortium board and Posit for support    
+* Interest in creating evaluation frameworks for skills (similar to unit tests)    
+* Phil offered to explore Posit AI resources and connect with relevant teams
+
+
+## **Date:** Feb 27 2026
 
   Presentations
 
