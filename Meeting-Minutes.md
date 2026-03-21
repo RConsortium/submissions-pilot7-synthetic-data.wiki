@@ -1,3 +1,49 @@
+## Date: Mar 20 2026
+
+### Cont. discussion of pilot 7s focus - AI Skills Development
+
+The team agreed to focus on developing open-source AI skills for biostatistics, specifically:
+
+Primary Use Case Selected: Group Sequential Design
+
+Focus on handling complex group sequential designs with different alpha spending functions and graphical alpha recycling. 
+
+
+Eric Zhang presented his existing work on group sequential design skills:
+
+Has developed skills using Claude AI that not only implement designs but understand theoretical knowledge behind them. 
+The AI was trained on key papers, technical manuals, and existing Statistical Analysis Plans (SAPs).
+Skills can design trials, validate other designs, generate tutorials, and answer regulatory questions.  
+The approach involves injecting domain knowledge through post-training to improve AI reasoning. 
+Successfully replicates complex designs from existing SAPs. 
+
+Evaluation Strategy Discussion: 
+
+The team discussed multiple approaches for evaluating AI-generated outputs:
+
+Short-term goals:
+
+Use existing SAPs as benchmark to test if AI can replicate sample size calculations, boundaries, and alpha split strategies.
+Create question-answer pairs mimicking FDA questions.
+
+Long-term vision:
+
+Develop skills that FDA reviewers could potentially use to assist their review process. (similar to shiny pilots - as complementary tool). 
+Create comprehensive coverage of biostatistics tasks with objective quality measures.
+Establish skills as modules of domain-specific knowledge that can be built upon.
+
+Next steps:
+- Eric Zhang to open source the skill he is working on
+- may consider reach out to keaven
+
+### Data Simulation Progress (pilot 7a): Erick Scott presented his work on using the G-formula to simulate individual-level patient data. He demonstrated:
+
+Creating causal DAGs from Pilot 1 data. 
+Generating synthetic SDTM datasets with proper temporal ordering. 
+Challenges with correlation accuracy due to the original Pilot 1 data being de-identified/scrambled rather than truly real. 
+
+Next Steps: The group discussed injecting model coefficients without access to real raw data, and the importance of injecting desired treatment effects into simulations.
+
 ## Date: Mar 13 2026  
 
 
