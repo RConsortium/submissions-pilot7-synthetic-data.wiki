@@ -1,3 +1,26 @@
+## Date: Apr 10 2026
+
+### 1. CDISC collaboration on synthetic data generation
+Darren from CDISC joined the joint effort on synthetic data generation.
+
+### 2. Update from Eric Scott: causal DAG approach for data generation
+Erick Scott shared progress on using causal DAGs to generate data. The group discussed three key questions:
+
+- **Should we start with raw data or SDTM?**  
+  The group felt there are benefits to starting with raw data. In the next meeting, Darren will share CDISC-related efforts and perspectives on raw data versus SDTM.
+
+- **Should simulation be based on patient-level data or summary statistics?**  
+  For pharma use cases, the group noted clear value in being able to simulate from summary statistics, in addition to patient-level data.
+
+- **How should the target package be integrated?**  
+  This topic will be discussed further in a future meeting.
+
+### 3. Update from Eric Zhang: first open-sourced skill
+Eric Zhang shared the first open-sourced [skill](https://github.com/RConsortium/pharma_skills/tree/main/group_sequential_design) on **group sequential design**. The team is currently collecting use cases, and everyone is encouraged to help spread the word. In particular, there is more interest in **complex design ideas and real use cases**, rather than simply replicating a number.
+
+An automated pipeline will be set up to evaluate performance **with and without the skill**. The team will also consider the distinction between a **plug-in approach versus a skill-based approach**.
+
+
 ## Date: Mar 20 2026
 
 ### Cont. discussion of pilot 7s focus - AI Skills Development
