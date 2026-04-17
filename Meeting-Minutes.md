@@ -1,3 +1,43 @@
+## Date Aprt 17 2026
+
+
+### Data Generation Update (Erick Scott)
+- Erick is working on generating CRF data using the `define.xml` from the Pilot 1 study and the schedule of activities.
+- He is creating an Excel workbook with visits and CRF forms for agent use.
+- The plan is to generate causal DAGs to simulate dependencies within and across forms.
+- He will perform parameter estimation and validate the generated data against SDTM data.
+- Once validated, the process will be extracted into a reusable skill.
+
+### CDISC Collaboration
+- Darren Moreland from CDISC reached out about moving the USDM model from the GPO V3 license to the MIT license.
+- A pull request has been submitted for the license change.
+- CDISC also has an oncology dataset simulation script available to share.
+
+### Skill Development and Testing (Eric Zhang)
+- Eric is currently collecting testing cases and automating the evaluation process.
+- He is working on converting GitHub issues into evaluation JSON files.
+- The community is encouraged to contribute advanced testing cases through the GitHub issue template.
+- Testing cases should include:
+  - prompt
+  - expected output
+  - assertions
+- The goal is to replicate existing designs and suggest improvements.
+- There is a need for experienced statisticians to provide relevant assertions.
+
+### Feature Requests and Future Considerations
+- A suggestion was made to integrate the ClinicalTrials.gov API to pull design parameters.
+- Bayesian methods were discussed, but the group decided to keep them separate from the current group sequential design skill.
+- The team also noted the need to consider clustering approaches for learning from past protocols.
+
+
+### Infrastructure Updates (Eli Miller)
+- Eli is working on migrating to non-profit organization infrastructure.
+- The team is considering an AWS Bedrock setup for a shared Claude account.
+- Guidance is expected to be ready by the next meeting.
+
+## Action Items
+- Team to submit abstracts for Rpharma.
+
 ## Date: Apr 10 2026
 
 ### 1. CDISC collaboration on synthetic data generation
