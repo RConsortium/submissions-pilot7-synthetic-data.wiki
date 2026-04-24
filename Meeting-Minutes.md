@@ -1,5 +1,38 @@
-## Date Aprt 17 2026
+## Date Apr 24 2026
+### 1. CDISC/USDM Work (Darren Moreland)
+* **Licensing:** Changed USDM repositories to **MIT licenses**.
+* **Data Sharing:** Shared synthetic oncology trial datasets for testing.
+* **360i Initiative:** Working on automating the workflow from **USDM through to SDTM**.
 
+
+### 2. CRF Data Generation (Eric Scott)
+* **Modernization:** Converting CDISC Pilot 1 annotated CRF forms into a **machine-readable format**.
+* **Model Testing:** Testing with three different AI models (varying quality).
+* **Validation:** Goal is to simulate individual patient-level CRF data and validate it against original pilot data estimates.
+* **Causal Mappings:** Developing **causal DAG (Directed Acyclic Graph) mappings** for dependencies between CRF forms.
+* **External Data:** Discussing access to transcelerate, Vivli, and Project Datasphere for additional testing.
+
+### 3. Major Announcement: Open Source Skill & Evaluation Pipeline (Yilong Zhang & Eric Zhang)
+* **New Skill:** Successfully open-sourced the first skill: **Group Sequential Design for survival endpoints**.
+* **Infrastructure:** Set up an automated **CI/CD evaluation pipeline** on GitHub.
+* **Benchmarking:**
+    * Collected **12 benchmark test cases** from community contributions.
+    * Evaluation compares performance with and without the skill across different AI models (Claude, Gemini, etc.).
+* **Tooling:**
+    * Using **Claude Code Routine** for remote job execution.
+    * Exploring **GitHub Copilot API** for broader model access.
+
+### 4. Community Contributions (How to Help)
+The community can contribute in two ways:
+1.  **Submit Benchmark Test Cases:** Submit via GitHub issues (no AI knowledge required).
+2.  **Evaluate/Improve Skills:** Run tests or provide suggestions for improvement.
+
+### 5. Call to Action
+The team is requesting more **community contributions of benchmark test cases**, specifically challenging scenarios where the skill might fail. They want statisticians and data scientists to help ensure the tools are robust and reliable for industry use.
+
+https://www.linkedin.com/pulse/call-contributors-open-source-ai-skills-pharma-statisticians-bbsw1-c14qc/?trackingId=JbSOdmXJoLzjK29giT9ilg%3D%3D
+
+## Date Apr 17 2026
 
 ### Data Generation Update (Erick Scott)
 - Erick is working on generating CRF data using the `define.xml` from the Pilot 1 study and the schedule of activities.
