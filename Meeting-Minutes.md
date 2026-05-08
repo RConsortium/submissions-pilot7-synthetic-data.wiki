@@ -1,3 +1,50 @@
+## Date May 9 2026
+
+### Erick Scott's Simulation Skill
+
+Erick presented a quad skill that generates individual patient data using causal DAGs. The workflow starts from an NCT ID, pulls data from ClinicalTrials.gov, generates CRF forms, and runs simulations with calibration.
+
+He is looking for access to real individual-level patient data to validate whether the simulated data’s causal structure aligns with actual trial data.
+
+### Jeff Dickinson's Admiral Skill
+
+Jeff created a new Admiral skill focused on ADSL, the basic demographic dataset, as a first step. The skill has already been merged into the repository and is ready for testing and benchmarking.
+
+The plan is to test it against Pharmaverse SDTM data and collect community test cases.
+
+### Nan Xiao's Benchmark Intake Form
+
+Nan developed a structured web-based intake form to standardize how benchmark test cases are submitted. This replaces the previous free-text GitHub issue approach with a form that generates structured JSON data, making it easier to parse and evaluate cases at scale.
+
+The goal is to collect 100+ benchmark cases to enable meaningful evaluation.
+
+### Current Skills Status
+
+The pharma skills repository currently includes three skills:
+
+1. **Group sequential trial design**
+   - Most mature skill
+   - Currently has 20–30 test cases
+
+2. **Trial simulation skill**
+   - Focuses on trial duration, power, and type I error
+
+3. **Admiral skill**
+   - Newest skill
+
+### Eli Lilly's Claude Code Approval
+
+Eric Nantz shared that Lilly has approved Claude Code usage, including for clinical trial data, through an enterprise subscription with an authentication shim.
+
+They use a sandboxed approach where Claude Code runs outside the data directories but can still read data in.
+
+### Discussion Points
+
+- Multi-agent workflows using different AI providers for different tasks
+- Challenges with AI code generation reliability and the need for governance
+- Testing strategies and validation concerns for AI-generated code
+- The distinction between convenience and compliance in AI tools
+
 ## Date Apr 24 2026
 ### 1. CDISC/USDM Work (Darren Moreland)
 * **Licensing:** Changed USDM repositories to **MIT licenses**.
