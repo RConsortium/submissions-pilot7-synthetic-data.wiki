@@ -1,3 +1,83 @@
+# Pilot 7 Weekly Sync — Meeting Minutes
+
+## Date May 16 2026
+
+### 1. FDA RFI on Real-Time Data Review and AI-Assisted Review
+
+Ning Leng shared the main agenda item: a feedbacj letter submitted to the FDA regarding its real-time data review and AI-driven early development review pilot.
+
+The key asks in the letter were to encourage FDA to:
+
+- Consider open-source components rather than locking into a single proprietary solution
+- Co-develop open-source AI skills with industry
+- Co-define benchmark test cases for evaluating AI models and workflows
+
+Terry has already reviewed the letter, and it is expected to appear on the public portal soon.
+
+The group discussed that while true co-development with FDA may be a stretch goal, a more practical model may be to propose ideas, develop examples, and receive FDA feedback in near real time.
+
+### 2. Phanikumar’s RAG-Based Proof of Concept
+
+Phanikumar shared a proof of concept using a RAG system where an LLM reads the SAP, protocol, and requirements, then writes code using `admiral` R functions.
+
+The system used:
+
+- `ragnar`
+- `ellmer`
+- DuckDB as the vector database
+- Five input documents, including:
+  - SAP
+  - Protocol
+  - XML / Excel file
+  - SDTM-IG
+  - ADaM-IG
+
+The proof of concept produced:
+
+- ADSL
+- ADAE
+- ADR datasets
+
+
+Phanikumar is also exploring the use of a local Llama model to reduce data leakage concerns. He plans to present the work more formally in next meeting.
+
+Ning and Eric N will explore how to better surface examples of different settings (perhaps with live blog. [issue here](https://github.com/RConsortium/submissions-pilot7-synthetic-data/issues/3))
+
+---
+
+### 3. Evaluation Pipeline for Group Sequential Design Skill
+
+Gen Zhu asked whether she could run the evaluation pipeline themselves for the group sequential design skill she contributed.
+
+Eric Zhang confirmed that she can:
+
+- Download the repository locally and run the automated evaluation pipeline
+- Use scheduled evaluation through Claude or GitHub Actions
+
+Since Gen uses GitHub Copilot rather than Claude, Eric suggested that they try running the pipeline and post any issues she encounters.
+
+---
+
+### 4. Cross-Tool Skill Compatibility
+
+Keaven shared that he has been exploring whether skills can be written in a way that works across multiple AI tools, including:
+
+- Claude Code
+- GitHub Copilot
+- Gemini
+- Codex
+
+He also mentioned that he has an intern starting on June 1 who may contribute to AI-related work.
+
+---
+
+### 5. Expanding Group Sequential Design Benchmark
+
+Eric Zhang shared plans to expand the current group sequential design benchmark into a broader clinical trial design benchmark.
+
+The idea is to move beyond a single design use case and create a more comprehensive benchmark framework that can evaluate AI-assisted workflows across broader clinical trial design scenarios.
+
+
 ## Date May 9 2026
 
 ### Erick Scott's Simulation Skill
