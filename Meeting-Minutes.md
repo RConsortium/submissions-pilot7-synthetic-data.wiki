@@ -1,5 +1,37 @@
 # Pilot 7 Weekly Sync — Meeting Minutes
 
+
+## Date July 10 2026
+
+## 1. IPD Skill Updates
+Joshua Chen presented several updates to the IPD simulation skill:
+- Added a Paperclip literature search agent that cites evidence.
+- Added an ODM XML validation schema compliant with CDIS standards.
+- Organized Python code into a `TrialSim` class for better structure.
+- Fixed data realism issues, including adding jitter to visit dates, fixing adverse event timing, and improving withdrawal logic.
+- Integrated an agent to fetch protocols from a Hugging Face dataset provided by Yilong Zhang.
+
+## 2. Data Quality Discussion
+Several GitHub issues were addressed, such as all AEs in the treatment arm being flagged as related, which was agreed to be unrealistic. Some flagged items were intentionally kept because they can realistically occur in trials, such as a small percentage of patients having no data due to dropping out before treatment.
+
+## 3. Hugging Face Dataset
+Yilong explained that the dataset, called Trial Design Bench, contains about 1,500 trials with protocol and SAP information pulled from top journals like JAMA and the New England Journal of Medicine over the past 10 years.
+
+## 4. Data Repository
+There was discussion about creating a repository of simulated data, potentially on GitHub or Hugging Face, to share with the FDA and the broader community. GitHub was seen as sufficient for now, with Hugging Face considered for scaling up.
+
+## 5. Full Pipeline Vision
+The group discussed building a full pipeline from IPD simulation through SDTM, ADAM, and potentially TLFs. Jeff Dickinson noted he has been testing the Admiral skill more than the SDTM Oak skill.
+
+## 6. Community Outreach
+There was discussion about releasing around 10 simulated studies to the community for feedback, potentially followed by a blog post or peer-reviewed publication.
+
+## 7. Gen AI Day Recap
+Eric Nantz briefly recapped the Gen AI Day event, noting good talks on skills, PKPD, and agentic workflows, and mentioned recordings are available on YouTube.
+
+## 8. Model Dependency Concern
+Eric Scott raised concerns about over-reliance on Anthropic models, noting some pharma companies are pulling away from them. The group agreed flexibility across models is important.
+
 ## Date May 16 2026
 
 ### 1. FDA RFI on Real-Time Data Review and AI-Assisted Review
